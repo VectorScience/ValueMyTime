@@ -6,7 +6,6 @@
 
 ![产品主页截图](./public/images/image.png)
 
-> 截图文件位于 `d:\Seafile\Projects\ValueMyTime\public\images\image.png`。
 
 ## 功能特性
 
